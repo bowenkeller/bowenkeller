@@ -1,4 +1,7 @@
-## Hi there 👋
+- Hi, I'm Bowen Keller
+- I'm currently a student at the University of Minnesota
+- I enjoy rock climbing, running, and skateboarding
+- Looking to pursue a career in data science
 
 <!--
 **bowenkeller/bowenkeller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
